@@ -1,0 +1,12 @@
+# CommenTik Flash - IDs de TikTok LIVE
+# Actualizado: 2026-12-25
+# Formato: una linea por tipo. El plugin lee este archivo al iniciar.
+# Si TikTok cambia un ID, se edita aca y el lector lo toma en la proxima lectura.
+ID Usuario: com.zhiliaoapp.musically:id/rap
+ID Comentarios: com.zhiliaoapp.musically:id/gsy
+ID Eventos: com.zhiliaoapp.musically:id/text
+ID Eventos: com.zhiliaoapp.musically:id/system_text
+# Nota: rap/gsy estan confirmados en el telefono de Miguel (2026-12-24).
+# text/system_text son la hipotesis de eventos tomada de Ivan; si no existen
+# en esta version de TikTok, esa parte simplemente no anuncia y no rompe
+# la lectura de comentarios.
